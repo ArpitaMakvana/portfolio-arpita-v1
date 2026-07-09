@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume — Arpita Makvana</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      line-height: 1.5;
+      margin: 0;
+      padding: 40px 20px;
+      background-color: #fafafa;
+    }
+    .resume-container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 40px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      border: 1px solid #ddd;
+    }
+    header {
+      border-bottom: 2px solid #333;
+      padding-bottom: 20px;
+      margin-bottom: 25px;
+    }
+    h1 {
+      margin: 0 0 10px 0;
+      font-size: 2.5rem;
+      color: #111;
+    }
+    .contact-info {
+      font-size: 0.9rem;
+      color: #666;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .contact-info a {
+      color: #c86446;
+      text-decoration: none;
+    }
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    h2 {
+      font-size: 1.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+      color: #222;
+    }
+    .item {
+      margin-bottom: 20px;
+    }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: bold;
+      color: #111;
+    }
+    .item-sub {
+      font-style: italic;
+      color: #555;
+      margin-bottom: 8px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: #444;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .skills-category {
+      font-size: 0.95rem;
+    }
+    .skills-category strong {
+      color: #111;
+    }
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .resume-container {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+      }
+      .no-print {
+        display: none;
+      }
+    }
+    .no-print-bar {
+      max-width: 800px;
+      margin: 0 auto 20px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .print-btn {
+      background-color: #333;
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .print-btn:hover {
+      background-color: #c86446;
+    }
+    .back-btn {
+      color: #333;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="no-print-bar no-print">
+    <a href="../index.html" class="back-btn">← Back to Portfolio</a>
+    <button onclick="window.print()" class="print-btn">Print Resume</button>
+  </div>
+
+  <div class="resume-container">
+    <header>
+      <h1>Arpita Makvana</h1>
+      <div class="contact-info">
+        <span>📞 +91 9106509855</span>
+        <span>📧 <a href="mailto:arpitamakvana2000@gmail.com">arpitamakvana2000@gmail.com</a></span>
+        <span>📍 Dwarka, Gujarat</span>
+        <span>🔗 <a href="https://www.linkedin.com/in/arpita-makwana-3a7a57269" target="_blank">LinkedIn</a></span>
+        <span>🔗 <a href="https://github.com/ArpitaMakvana" target="_blank">GitHub</a></span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        AI/ML-focused Computer Engineering student with strong expertise in machine learning, deep learning, and NLP. Experienced in building multimodal ML systems, recommendation engines, and CNN-based models. Proven ability to design scalable pipelines, perform data preprocessing, and deploy intelligent systems. Passionate about solving real-world problems using AI and continuously advancing technical skills.
+      </p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skills-category">
+          <strong>Core AI/ML:</strong> Machine Learning, Deep Learning, NLP, Data Preprocessing, CNN
+        </div>
+        <div class="skills-category">
+          <strong>Languages:</strong> Python, C++, JavaScript, HTML, CSS
+        </div>
+        <div class="skills-category">
+          <strong>Databases:</strong> SQL, PostgreSQL, NoSQL, Amazon S3, NeonDB
+        </div>
+        <div class="skills-category">
+          <strong>Tools/Tech:</strong> PyTorch, LightGBM, AWS, Redis, Vercel, Render, Git/GitHub
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>LDRP Institute of Technology & Research, Gandhinagar</span>
+          <span>Expected Apr 2027</span>
+        </div>
+        <div class="item-sub">Bachelor of Engineering in Computer Engineering</div>
+        <ul>
+          <li>Cumulative GPA: 8.30 / 10</li>
+        </ul>
+      </div>
+      
+      <div class="item">
+        <div class="item-header">
+          <span>Government Polytechnic, Porbandar</span>
+          <span>Jun 2021 - Apr 2024</span>
+        </div>
+        <div class="item-sub">Diploma in Computer Engineering</div>
+        <ul>
+          <li>Cumulative GPA: 8.20 / 10</li>
+        </ul>
+      </div>
+      
+      <div class="item">
+        <div class="item-header">
+          <span>PVM Girls High School, Dwarka</span>
+          <span>Jul 2020 - Jul 2021</span>
+        </div>
+        <div class="item-sub">Higher Secondary Education (GSHSEB)</div>
+        <ul>
+          <li>Cumulative Percentage: 80%</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>Multimodal Cognitive Prediction System</span>
+          <span>PyTorch, LightGBM, Python</span>
+        </div>
+        <ul>
+          <li>Designed and implemented a multimodal ML/DL system integrating image, text, and behavioral data.</li>
+          <li>Built a leakage-safe pipeline using PyTorch and LightGBM for reliable cognitive load predictions.</li>
+          <li>Engineered feature extraction and automated report generation for performance insights.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>Movie Recommendation System</span>
+          <span>Python, Scikit-learn, Pandas</span>
+        </div>
+        <ul>
+          <li>Developed a hybrid recommendation system using content-based and collaborative filtering.</li>
+          <li>Improved recommendation relevance through similarity scoring and user behavior analysis.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>Gender Classification using CNN</span>
+          <span>TensorFlow, Keras, CNN</span>
+        </div>
+        <ul>
+          <li>Built a convolutional neural network for image classification tasks.</li>
+          <li>Performed data preprocessing, augmentation, model training, and evaluation.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>Grocery Web Application</span>
+          <span>HTML, CSS, JS, SQL</span>
+        </div>
+        <ul>
+          <li>Developed a scalable grocery website with dynamic content rendering.</li>
+          <li>Implemented product management, user interaction, and efficient backend handling.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Research Work</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>Conference Paper: ELECTRA-BiLSTM-Attention Contextual NLP Evaluation</span>
+          <span>CIMA 2025</span>
+        </div>
+        <ul>
+          <li>Proposed and benchmarked a hybrid NLP architecture integrating ELECTRA, BiLSTM, attention mechanisms, and ElHBiAt across five domains to optimize accuracy, efficiency, and deployment flexibility.</li>
+          <li>Accepted in Congress on Intelligent and Algorithms (CIMA 2025) with Springer SCOPUS proceedings.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Achievements</h2>
+      <ul>
+        <li>Secured Grant of 2,500 INR from the M. M. Patel Students Research Project Cell (MMPSRPC) for the CIMA '25 Conference Paper.</li>
+        <li>Selected as a Semi-Finalist at ImpactThon by KSV, ranking among the Top 45 teams in Track 2: Safe, Trusted & Responsible Technology.</li>
+        <li>Co-authored a research paper published in Springer Scopus through CIMA 2025.</li>
+        <li>Achieved Semi-Finalist position at the Innovation Challenge hosted by DAU in collaboration with Intuitive for developing an AI-driven innovative solution.</li>
+      </ul>
+    </section>
+  </div>
+
+</body>
+</html>

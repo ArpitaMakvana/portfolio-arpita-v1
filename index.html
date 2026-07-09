@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arpita Makvana — AI/ML Engineer & Computer Architect</title>
+  
+  <!-- Meta Tags for SEO -->
+  <meta name="description" content="AI/ML-focused Computer Engineering student from Dwarka, Gujarat. Developer of multimodal systems, recommendation engines, and NLP research papers.">
+  <meta name="keywords" content="Arpita Makvana, AI ML Engineer, Deep Learning, NLP, PyTorch, Dwarka, Gujarat, LDRP, Portfolio">
+  <meta name="author" content="Arpita Makvana">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Arpita Makvana — AI/ML Engineer & Computer Architect">
+  <meta property="og:description" content="AI/ML-focused Computer Engineering student from Dwarka, Gujarat. Developer of multimodal systems, recommendation engines, and NLP research papers.">
+  <meta property="og:type" content="website">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor Follower -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress-bar" class="scroll-progress"></div>
+
+  <!-- Noise Overlay Texture -->
+  <div class="noise-overlay"></div>
+
+  <!-- Preloader Screen -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-logo">Arpita.</div>
+    <div class="preloader-status">Assembling neural pipelines...</div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="container nav-container">
+      <div class="logo-profile-group" style="display: flex; align-items: center; gap: 12px;">
+        <a class="logo" href="#home">Arpita.</a>
+        
+        <!-- Hoverable/Clickable Profile Card -->
+        <div class="nav-profile-wrapper">
+          <button class="nav-profile-trigger" id="nav-profile-trigger" aria-label="Open profile summary">
+            <img src="assets/profile.jpg" alt="Arpita Profile Badge">
+            <span class="status-dot"></span>
+          </button>
+          
+          <div class="nav-profile-card brutal-card">
+            <div class="profile-card-header">
+              <img src="assets/profile.jpg" alt="Arpita Makvana">
+              <div>
+                <h4>Arpita Makvana</h4>
+                <p>AI/ML Dev & Scholar</p>
+              </div>
+            </div>
+            <div class="profile-card-body">
+              <div class="profile-status">
+                <span class="pulse-dot"></span>
+                <span>Epoch: 26 // Training ML Models</span>
+              </div>
+              <div class="profile-mini-stats">
+                <div class="p-mini-stat">
+                  <span>GPA</span>
+                  <strong>8.30</strong>
+                </div>
+                <div class="p-mini-stat">
+                  <span>Papers</span>
+                  <strong>1 Scopus</strong>
+                </div>
+              </div>
+            </div>
+            <div class="profile-card-footer">
+              <a href="#contact" class="brutal-btn" style="padding: 6px 12px; font-size: 0.75rem; width: 100%; justify-content: center;">Let's Talk</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="nav-blob" id="nav-blob"></div>
+      <ul class="nav-links" role="list">
+        <li><button data-target="home" class="active">Home</button></li>
+        <li><button data-target="projects">Projects</button></li>
+        <li><button data-target="about">About</button></li>
+        <li><button data-target="gallery">Gallery</button></li>
+        <li><button data-target="hobbies">Hobbies</button></li>
+        <li><button data-target="achievements">Research</button></li>
+        <li><button data-target="skills">Skills</button></li>
+        <li><button data-target="contact">Contact</button></li>
+      </ul>
+      
+      <div class="header-actions">
+        <button id="theme-toggle" class="social-btn" style="border-radius: 50%; font-size: 1rem;" aria-label="Toggle theme">☀️</button>
+        <button id="cmd-palette-trigger" class="kbd-shortcut" aria-label="Open command menu">⌘K</button>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <div id="mobile-nav-overlay" class="mobile-nav-overlay">
+    <ul class="mobile-nav-links">
+      <li><button data-target="home">Home</button></li>
+      <li><button data-target="projects">Projects</button></li>
+      <li><button data-target="about">About</button></li>
+      <li><button data-target="gallery">Gallery</button></li>
+      <li><button data-target="hobbies">Hobbies</button></li>
+      <li><button data-target="achievements">Research</button></li>
+      <li><button data-target="skills">Skills</button></li>
+      <li><button data-target="contact">Contact</button></li>
+    </ul>
+  </div>
+
+  <!-- Main Content Wrapper -->
+  <main id="main-content">
+    
+    <!-- Hero / Home Section -->
+    <section id="home">
+      <!-- Background Canvas for interactive nodes -->
+      <canvas id="particles-canvas"></canvas>
+      
+      <div class="container relative" style="z-index: 10;">
+        <div class="hero-grid">
+          
+          <!-- Hero Text -->
+          <div class="reveal-scroll">
+            <span class="hero-sub">Dwarka, Gujarat, India</span>
+            <h1 class="hero-title">
+              <span>Hi, I'm Arpita</span>
+              <span class="gradient-text">Building <span id="typewriter-text">Intelligent Systems.</span></span>
+            </h1>
+            <div class="hero-tagline" id="hero-tagline" style="font-family: var(--font-mono); font-size: 0.9rem; color: var(--accent-primary); margin-top: 10px; margin-bottom: 20px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px;">Precision in Code. Boldness in Vision.</div>
+            <p class="hero-desc">
+              AI/ML-focused Computer Engineering student. Expert in designing deep learning pipelines, multimodal prediction engines, and contextual NLP models that solve real-world problems.
+            </p>
+            
+            <div class="hero-buttons">
+              <a href="#contact" class="brutal-btn cta-btn magnetic-btn">Get In Touch <span class="cta-arrow">→</span></a>
+              <a href="assets/resume.html" target="_blank" class="brutal-btn secondary magnetic-btn">View Resume</a>
+            </div>
+            
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/arpita-makwana-3a7a57269" target="_blank" class="social-btn" aria-label="LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+              <a href="https://github.com/ArpitaMakvana" target="_blank" class="social-btn" aria-label="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </a>
+              <a href="mailto:arpitamakvana2000@gmail.com" class="social-btn" aria-label="Email">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </a>
+              <a href="https://medium.com/@ArpitaMakwana" target="_blank" class="social-btn" aria-label="Medium">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path></svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Hero Photo Frame -->
+          <div class="hero-image-wrapper reveal-scroll">
+            <div class="hero-image-frame">
+              <img src="assets/profile.jpg" alt="Arpita Makvana" class="hero-img">
+              <div class="image-badge">ARPITA // AI_DEV</div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="container">
+        <span class="section-tag">Projects</span>
+        <h2 class="section-title">Intelligent Implementations</h2>
+        <div class="section-line reveal-scroll"></div>
+        <p class="section-desc">
+          Each project bridges research-grade algorithms with practical, scalable full-stack pipelines.
+        </p>
+        
+        <div class="projects-grid">
+          
+          <!-- Project 1 -->
+          <div class="brutal-card project-card reveal-scroll">
+            <div class="project-meta">
+              <span>Deep Learning / ML</span>
+              <span>2026</span>
+            </div>
+            
+            <!-- Project Visual Graphic -->
+            <div class="project-visual">
+              <div class="visual-bg gradient-1" style="background: linear-gradient(135deg, #d07a5f 0%, #141816 100%);"></div>
+              <div class="visual-overlay"></div>
+              <div class="visual-nodes">
+                <span class="node pulse-1" style="top: 25%; left: 30%;"></span>
+                <span class="node pulse-2" style="top: 60%; left: 70%;"></span>
+                <span class="node pulse-3" style="top: 40%; left: 55%;"></span>
+                <svg class="node-lines" style="position: absolute; inset: 0; width: 100%; height: 100%;"><line x1="30%" y1="25%" x2="55%" y2="40%" stroke="var(--border-color)" stroke-width="1.5" opacity="0.3"/><line x1="55%" y1="40%" x2="70%" y2="60%" stroke="var(--border-color)" stroke-width="1.5" opacity="0.3"/></svg>
+              </div>
+              <div class="project-card-badge">COGNIT // AI</div>
+              <div class="project-hover-details">
+                <p>Designed and implemented a multimodal system integrating image, text, and behavioral features to predict cognitive loads. Built a leakage-safe pipeline in PyTorch and LightGBM with automated performance reports.</p>
+              </div>
+            </div>
+            <h3 class="project-title">Multimodal Cognitive Prediction System</h3>
+            <p class="project-desc">
+              Designed and implemented a multimodal system integrating image, text, and behavioral features to predict cognitive loads. Built a leakage-safe pipeline in PyTorch and LightGBM with automated performance reports.
+            </p>
+            <div class="project-tech">
+              <span class="brutal-tag">PyTorch</span>
+              <span class="brutal-tag">LightGBM</span>
+              <span class="brutal-tag">Python</span>
+              <span class="brutal-tag">Feature Eng</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/ArpitaMakvana/C.O.G.N.I.T" target="_blank" class="project-link">
+                Source Code
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Project 2 -->
+          <div class="brutal-card project-card reveal-scroll">
+            <div class="project-meta">
+              <span>Recommendation Systems</span>
+              <span>2026</span>
+            </div>
+            
+            <!-- Project Visual Graphic -->
+            <div class="project-visual">
+              <div class="visual-bg gradient-2" style="background: linear-gradient(135deg, #2e4a3f 0%, #141816 100%);"></div>
+              <div class="visual-overlay"></div>
+              <div class="visual-nodes" style="position: relative;">
+                <div class="rec-reel" style="font-size: 2.2rem; text-align: center; margin-top: 40px; filter: drop-shadow(2px 2px 0px var(--accent-primary));">🎬</div>
+                <div class="brutal-tag rec-bubble" style="position: absolute; top: 15%; left: 15%; font-size: 0.6rem; transform: rotate(-5deg);">Sci-Fi</div>
+                <div class="brutal-tag rec-bubble" style="position: absolute; top: 50%; left: 65%; font-size: 0.6rem; transform: rotate(4deg);">Drama</div>
+              </div>
+              <div class="project-card-badge">REC // HYBRID</div>
+              <div class="project-hover-details">
+                <p>Developed a hybrid recommendation system leveraging content-based filtering and collaborative filtering. Implemented customized similarity scoring and user-profile vector tracking for personalized real-time results.</p>
+              </div>
+            </div>
+            <h3 class="project-title">Movie Recommendation Engine</h3>
+            <p class="project-desc">
+              Developed a hybrid recommendation system leveraging content-based filtering and collaborative filtering. Implemented customized similarity scoring and user-profile vector tracking for personalized real-time results.
+            </p>
+            <div class="project-tech">
+              <span class="brutal-tag">Python</span>
+              <span class="brutal-tag">Scikit-learn</span>
+              <span class="brutal-tag">Pandas</span>
+              <span class="brutal-tag">Vector Math</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link">
+                Source Code
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Project 3 -->
+          <div class="brutal-card project-card reveal-scroll">
+            <div class="project-meta">
+              <span>Computer Vision</span>
+              <span>2025</span>
+            </div>
+            
+            <!-- Project Visual Graphic -->
+            <div class="project-visual">
+              <div class="visual-bg gradient-3" style="background: linear-gradient(135deg, #8c7f73 0%, #141816 100%);"></div>
+              <div class="visual-overlay"></div>
+              <div class="visual-nodes" style="display: flex; align-items: center; justify-content: center; height: 100%; perspective: 500px;">
+                <div class="cnn-box" style="transform: rotateX(20deg) rotateY(-20deg); display: flex; flex-direction: column; gap: 8px;">
+                  <div class="cnn-layer" style="width: 60px; height: 35px; border: 1.5px solid var(--border-color); background-color: rgba(208, 122, 95, 0.2); box-shadow: 3px 3px 0px var(--border-color);"></div>
+                  <div class="cnn-layer" style="width: 50px; height: 30px; border: 1.5px solid var(--border-color); background-color: rgba(46, 74, 63, 0.2); margin-left: 5px; box-shadow: 3px 3px 0px var(--border-color);"></div>
+                </div>
+              </div>
+              <div class="project-card-badge">CNN // VISION</div>
+              <div class="project-hover-details">
+                <p>Created a convolutional neural network (CNN) for high-accuracy image classification. Engineered robust preprocessing, real-time image augmentation, and evaluation metrics using TensorFlow/Keras.</p>
+              </div>
+            </div>
+            <h3 class="project-title">Gender Classification using CNN</h3>
+            <p class="project-desc">
+              Created a convolutional neural network (CNN) for high-accuracy image classification. Engineered robust preprocessing, real-time image augmentation, and evaluation metrics using TensorFlow/Keras.
+            </p>
+            <div class="project-tech">
+              <span class="brutal-tag">TensorFlow</span>
+              <span class="brutal-tag">CNN</span>
+              <span class="brutal-tag">Keras</span>
+              <span class="brutal-tag">Computer Vision</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link">
+                Source Code
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Project 4 -->
+          <div class="brutal-card project-card reveal-scroll">
+            <div class="project-meta">
+              <span>Full-Stack Web</span>
+              <span>2024</span>
+            </div>
+            
+            <!-- Project Visual Graphic -->
+            <div class="project-visual">
+              <div class="visual-bg gradient-4" style="background: linear-gradient(135deg, #dfd5c6 0%, #141816 100%);"></div>
+              <div class="visual-overlay"></div>
+              <div class="visual-nodes" style="position: relative;">
+                <div class="cart-box" style="font-size: 2.2rem; text-align: center; margin-top: 40px; filter: drop-shadow(2px 2px 0px var(--accent-primary));">🛒</div>
+                <div class="brutal-tag item-pill" style="position: absolute; top: 15%; left: 20%; font-size: 0.6rem; transform: rotate(-3deg);">Fruits</div>
+                <div class="brutal-tag item-pill" style="position: absolute; top: 55%; left: 55%; font-size: 0.6rem; transform: rotate(3deg);">SQL DB</div>
+              </div>
+              <div class="project-card-badge">SQL // FULLSTACK</div>
+              <div class="project-hover-details">
+                <p>Developed a scalable grocery platform utilizing dynamic content rendering. Features solid product inventory catalogs, secure customer state handling, and optimized backend query operations.</p>
+              </div>
+            </div>
+            <h3 class="project-title">Scalable Grocery Web Application</h3>
+            <p class="project-desc">
+              Developed a scalable grocery platform utilizing dynamic content rendering. Features solid product inventory catalogs, secure customer state handling, and optimized backend query operations.
+            </p>
+            <div class="project-tech">
+              <span class="brutal-tag">HTML/CSS</span>
+              <span class="brutal-tag">JavaScript</span>
+              <span class="brutal-tag">SQL</span>
+              <span class="brutal-tag">Backend API</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link">
+                Source Code
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Deep Dive</h2>
+        <div class="section-line reveal-scroll"></div>
+        
+        <div class="about-layout">
+          
+          <!-- Biography -->
+          <div class="about-bio reveal-scroll">
+            <p>
+              I am a Computer Engineering student specializing in **Artificial Intelligence & Machine Learning**. My passion lies at the intersection of deep mathematics and system implementations—taking complex model architectures from papers and writing clean, scalable pipelines to deploy them.
+            </p>
+            <p>
+              Having lived across **Dwarka** and studied in **Gandhinagar** and **Porbandar**, I carry a coastal mindset—patient, persistent, and always seeking depth. I believe machine learning represents a new way to map the complexities of our world.
+            </p>
+            
+            <div class="quote-block">
+              "Dwarka taught me the depth of the ocean; Machine Learning taught me the infinite ways to model it."
+            </div>
+            
+            <!-- Statistics -->
+            <div class="about-stats">
+              <div class="stat-box">
+                <div class="stat-label">Cumulative GPA</div>
+                <div class="stat-val">8.30 / 10</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-label">Scopus Publications</div>
+                <div class="stat-val">1 Paper</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-label">Project Count</div>
+                <div class="stat-val">4 Shipped</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-label">Hometown Location</div>
+                <div class="stat-val">Dwarka</div>
+              </div>
+            </div>
+            
+            <!-- Skill Progress Rings (Animated on scroll) -->
+            <div class="skills-rings-container reveal-scroll" style="margin-top: 28px;">
+              <span class="hero-sub" style="font-size: 0.75rem; margin-bottom: 16px; display: block;">Model Accuracy (Core Competencies)</span>
+              
+              <div class="skills-rings-grid" style="display: flex; gap: 24px; flex-wrap: wrap; justify-content: space-between;">
+                
+                <!-- Ring 1 -->
+                <div class="skill-ring-box" style="flex: 1; min-width: 100px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px;">
+                  <div class="ring-svg-wrapper" style="position: relative; width: 80px; height: 80px;">
+                    <svg class="ring-svg" width="80" height="80" style="transform: rotate(-90deg);">
+                      <circle class="ring-bg" cx="40" cy="40" r="32" stroke="var(--bg-color)" stroke-width="6" fill="transparent" style="stroke: var(--surface-color);"/>
+                      <circle class="ring-fill ring-fill-glow" cx="40" cy="40" r="32" stroke="var(--accent-primary)" stroke-width="6" fill="transparent" stroke-linecap="round" stroke-dasharray="201" stroke-dashoffset="201" data-percent="92"/>
+                    </svg>
+                    <div class="ring-percent" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; color: var(--text-main);">0%</div>
+                  </div>
+                  <span style="font-family: var(--font-heading); font-size: 0.8rem; font-weight: 700; color: var(--text-muted); display: block; margin-top: 4px;">Deep Learning</span>
+                </div>
+                
+                <!-- Ring 2 -->
+                <div class="skill-ring-box" style="flex: 1; min-width: 100px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px;">
+                  <div class="ring-svg-wrapper" style="position: relative; width: 80px; height: 80px;">
+                    <svg class="ring-svg" width="80" height="80" style="transform: rotate(-90deg);">
+                      <circle class="ring-bg" cx="40" cy="40" r="32" stroke="var(--bg-color)" stroke-width="6" fill="transparent" style="stroke: var(--surface-color);"/>
+                      <circle class="ring-fill ring-fill-glow" cx="40" cy="40" r="32" stroke="var(--accent-primary)" stroke-width="6" fill="transparent" stroke-linecap="round" stroke-dasharray="201" stroke-dashoffset="201" data-percent="88"/>
+                    </svg>
+                    <div class="ring-percent" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; color: var(--text-main);">0%</div>
+                  </div>
+                  <span style="font-family: var(--font-heading); font-size: 0.8rem; font-weight: 700; color: var(--text-muted); display: block; margin-top: 4px;">NLP Systems</span>
+                </div>
+                
+                <!-- Ring 3 -->
+                <div class="skill-ring-box" style="flex: 1; min-width: 100px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px;">
+                  <div class="ring-svg-wrapper" style="position: relative; width: 80px; height: 80px;">
+                    <svg class="ring-svg" width="80" height="80" style="transform: rotate(-90deg);">
+                      <circle class="ring-bg" cx="40" cy="40" r="32" stroke="var(--bg-color)" stroke-width="6" fill="transparent" style="stroke: var(--surface-color);"/>
+                      <circle class="ring-fill ring-fill-glow" cx="40" cy="40" r="32" stroke="var(--accent-primary)" stroke-width="6" fill="transparent" stroke-linecap="round" stroke-dasharray="201" stroke-dashoffset="201" data-percent="85"/>
+                    </svg>
+                    <div class="ring-percent" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; color: var(--text-main);">0%</div>
+                  </div>
+                  <span style="font-family: var(--font-heading); font-size: 0.8rem; font-weight: 700; color: var(--text-muted); display: block; margin-top: 4px;">Data MLOps</span>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+          </div>
+          
+          <!-- Education History -->
+          <div class="reveal-scroll">
+            <span class="hero-sub" style="margin-bottom: 8px;">Education Timeline</span>
+            <div class="education-list">
+              
+              <!-- Education Item 1 -->
+              <div class="edu-item">
+                <div class="edu-title">LDRP Institute of Technology & Research</div>
+                <div class="edu-subtitle">Bachelor of Engineering in Computer Engineering</div>
+                <div class="edu-meta">
+                  <span>GPA: 8.30</span>
+                  <span>Expected Apr 2027</span>
+                </div>
+              </div>
+              
+              <!-- Education Item 2 -->
+              <div class="edu-item">
+                <div class="edu-title">Government Polytechnic, Porbandar</div>
+                <div class="edu-subtitle">Diploma in Computer Engineering</div>
+                <div class="edu-meta">
+                  <span>GPA: 8.20</span>
+                  <span>Jun 2021 - Apr 2024</span>
+                </div>
+              </div>
+              
+              <!-- Education Item 3 -->
+              <div class="edu-item">
+                <div class="edu-title">PVM Girls High School, Dwarka</div>
+                <div class="edu-subtitle">Higher Secondary Education (GSHSEB)</div>
+                <div class="edu-meta">
+                  <span>Percentage: 80%</span>
+                  <span>Jul 2020 - Jul 2021</span>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+      <div class="container">
+        <span class="section-tag">Moments</span>
+        <h2 class="section-title">Life & Landscapes</h2>
+        <div class="section-line reveal-scroll"></div>
+        <p class="section-desc">
+          A visual glimpse into my workspace, coastal travels, and everyday milestones.
+        </p>
+        
+        <div class="gallery-grid">
+          
+          <!-- Gallery Item 1 -->
+          <div class="gallery-item brutal-card reveal-scroll" data-index="0">
+            <div class="gallery-img-wrapper">
+              <img src="assets/gallery-coast.jpg" alt="Dwarka Coastline" class="gallery-img">
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-category">Coastal Travels</span>
+              <h3 class="gallery-item-title">Dwarka Coastline</h3>
+            </div>
+          </div>
+          
+          <!-- Gallery Item 2 -->
+          <div class="gallery-item brutal-card reveal-scroll" data-index="1">
+            <div class="gallery-img-wrapper">
+              <img src="assets/gallery-park.jpg" alt="Sunny Days" class="gallery-img">
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-category">Milestones</span>
+              <h3 class="gallery-item-title">Sunny Days</h3>
+            </div>
+          </div>
+          
+          <!-- Gallery Item 3 -->
+          <div class="gallery-item brutal-card reveal-scroll" data-index="2">
+            <div class="gallery-img-wrapper">
+              <img src="assets/gallery-hearts.jpg" alt="Coding Focus" class="gallery-img">
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-category">Reflections</span>
+              <h3 class="gallery-item-title">Coding Focus</h3>
+            </div>
+          </div>
+          
+          <!-- Gallery Item 4 -->
+          <div class="gallery-item brutal-card reveal-scroll" data-index="3">
+            <div class="gallery-img-wrapper">
+              <img src="assets/gallery-butterflies.jpg" alt="Creative Recharges" class="gallery-img">
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-category">Recharges</span>
+              <h3 class="gallery-item-title">Creative Recharges</h3>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies & Bollywood Player Section -->
+    <section id="hobbies">
+      <div class="container">
+        <span class="section-tag">Beyond Code</span>
+        <h2 class="section-title">Hobbies & Custom Tracks</h2>
+        <div class="section-line reveal-scroll"></div>
+        <p class="section-desc">
+          When my compiler is idle, you can find me diving into books, smashing shuttles on the court, or playing custom ML-parodies of Bollywood songs!
+        </p>
+        
+        <div class="hobbies-layout">
+          
+          <!-- Hobbies Cards List -->
+          <div class="hobbies-cards reveal-scroll">
+            
+            <!-- Hobby 1 -->
+            <div class="brutal-card hobby-card">
+              <span class="hobby-icon">📚</span>
+              <div>
+                <h3 class="hobby-name">Reading</h3>
+                <p class="hobby-desc">Exploring tech blogs, classic literature, and cognitive research papers to expand my knowledge limits.</p>
+              </div>
+            </div>
+            
+            <!-- Hobby 2 -->
+            <div class="brutal-card hobby-card">
+              <span class="hobby-icon">🏸</span>
+              <div>
+                <h3 class="hobby-name">Playing Badminton</h3>
+                <p class="hobby-desc">My primary source of physical calibration. Builds rapid reflexes, stamina, and strategic planning.</p>
+              </div>
+            </div>
+            
+            <!-- Hobby 3 -->
+            <div class="brutal-card hobby-card">
+              <span class="hobby-icon">🎵</span>
+              <div>
+                <h3 class="hobby-name">Listening to Music</h3>
+                <p class="hobby-desc">Deeply inspired by Bollywood. Listening to rhythms is how I recharge my creative neural nets.</p>
+              </div>
+            </div>
+            
+          </div>
+          
+          <!-- Music Player (Interactive custom player) -->
+          <div class="music-player reveal-scroll" id="music-player">
+            <!-- Header bar -->
+            <div class="player-header">
+              <span class="player-status-tag">PLAYING MOCK</span>
+              <span class="player-brand">AMP-Player v1.0</span>
+            </div>
+            
+            <div class="player-body">
+              <!-- Disk + Title info -->
+              <div class="player-track-info">
+                <div class="player-disk-wrapper">
+                  <div class="player-disk-center"></div>
+                </div>
+                <div class="player-track-text">
+                  <h4 class="player-track-title" id="track-title">Loading Track...</h4>
+                  <p class="player-track-subtitle" id="track-subtitle">Extracting features...</p>
+                </div>
+              </div>
+              
+              <!-- Waveform Visualizer -->
+              <div class="player-visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+              </div>
+              
+              <!-- Lyrics sync container -->
+              <div class="player-lyrics">
+                <p id="lyrics-text">Press play to start singing along...</p>
+              </div>
+              
+              <!-- Progress timeline -->
+              <div class="player-progress-container">
+                <div class="player-progress-track" id="player-progress-track">
+                  <div class="player-progress-bar" id="player-progress-bar"></div>
+                </div>
+                <div class="player-time">
+                  <span id="curr-time">0:00</span>
+                  <span id="total-time">0:00</span>
+                </div>
+              </div>
+              
+              <!-- Buttons -->
+              <div class="player-controls">
+                <button class="player-btn" id="prev-btn" aria-label="Previous track">⏮️</button>
+                <button class="player-btn play-pause-btn" id="play-pause-btn" aria-label="Play or Pause">▶️</button>
+                <button class="player-btn" id="next-btn" aria-label="Next track">⏭️</button>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Work & Achievements Section -->
+    <section id="achievements">
+      <div class="container">
+        <span class="section-tag">Research & Wins</span>
+        <h2 class="section-title">Validated Milestones</h2>
+        <div class="section-line reveal-scroll"></div>
+        
+        <div class="achievements-grid">
+          
+          <!-- Research Showcase (Left) -->
+          <div class="brutal-card research-showcase reveal-scroll">
+            <span class="hero-sub" style="color: var(--accent-primary)">Conference Paper (CIMA 2025)</span>
+            <h3 class="project-title" style="font-size: 1.4rem;">
+              Hybridizing Contextual NLP: A Comparative Evaluation of ELECTRA-BiLSTM-Attention Across Diverse Language Tasks
+            </h3>
+            <p class="project-desc" style="font-size: 0.95rem;">
+              Proposed and benchmarked a hybrid deep learning NLP architecture. Integrates ELECTRA embeddings, Bidirectional LSTM units, and multi-headed attention mechanisms across five distinct text classification domains to optimize accuracy, throughput, and deployment flexibility. Accepted for publication in Springer Scopus.
+            </p>
+            <div class="project-tech">
+              <span class="brutal-tag">ELECTRA</span>
+              <span class="brutal-tag">BiLSTM</span>
+              <span class="brutal-tag">Attention</span>
+              <span class="brutal-tag">Scopus Index</span>
+            </div>
+          </div>
+          
+          <!-- Achievements List (Right) -->
+          <div class="achievement-list reveal-scroll">
+            
+            <!-- Ach 1 -->
+            <div class="ach-item">
+              <span class="ach-icon">💵</span>
+              <div class="ach-text">
+                <h4 class="ach-title">Research Cell Grant</h4>
+                <p>Secured a grant of 2,500 INR from the M. M. Patel Students Research Project Cell (MMPSRPC) for the CIMA '25 Conference Paper.</p>
+              </div>
+            </div>
+            
+            <!-- Ach 2 -->
+            <div class="ach-item">
+              <span class="ach-icon">🥈</span>
+              <div class="ach-text">
+                <h4 class="ach-title">ImpactThon Semi-Finalist</h4>
+                <p>Selected as a Semi-Finalist at ImpactThon by KSV, ranking in the Top 45 teams in Track 2: Safe, Trusted & Responsible Technology.</p>
+              </div>
+            </div>
+            
+            <!-- Ach 3 -->
+            <div class="ach-item">
+              <span class="ach-icon">💡</span>
+              <div class="ach-text">
+                <h4 class="ach-title">Innovation Challenge</h4>
+                <p>Achieved Semi-Finalist position at the Innovation Challenge hosted by DAU in collaboration with Intuitive for building AI systems.</p>
+              </div>
+            </div>
+            
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <div class="container">
+        <span class="section-tag">Tech Matrix</span>
+        <h2 class="section-title">Skills & Toolkit</h2>
+        <div class="section-line reveal-scroll"></div>
+        <p class="section-desc">
+          A breakdown of my technical competencies and software systems that I use in daily development.
+        </p>
+        
+        <div class="skills-wrapper">
+          
+          <!-- Core AI/ML -->
+          <div class="skill-category reveal-scroll">
+            <h3 class="skill-cat-title">Core AI/ML</h3>
+            <div class="skill-tags">
+              <span class="brutal-tag">Machine Learning</span>
+              <span class="brutal-tag">Deep Learning</span>
+              <span class="brutal-tag">NLP</span>
+              <span class="brutal-tag">Data Preprocessing</span>
+              <span class="brutal-tag">CNN</span>
+              <span class="brutal-tag">Feature Eng</span>
+            </div>
+          </div>
+          
+          <!-- Languages -->
+          <div class="skill-category reveal-scroll">
+            <h3 class="skill-cat-title">Languages</h3>
+            <div class="skill-tags">
+              <span class="brutal-tag">Python</span>
+              <span class="brutal-tag">C++</span>
+              <span class="brutal-tag">JavaScript</span>
+              <span class="brutal-tag">HTML5 / CSS3</span>
+            </div>
+          </div>
+          
+          <!-- Databases & Cloud -->
+          <div class="skill-category reveal-scroll">
+            <h3 class="skill-cat-title">Databases & S3</h3>
+            <div class="skill-tags">
+              <span class="brutal-tag">SQL</span>
+              <span class="brutal-tag">PostgreSQL</span>
+              <span class="brutal-tag">NoSQL</span>
+              <span class="brutal-tag">Amazon S3</span>
+              <span class="brutal-tag">NeonDB</span>
+            </div>
+          </div>
+          
+          <!-- Tools & Platforms -->
+          <div class="skill-category reveal-scroll">
+            <h3 class="skill-cat-title">Tools & Frameworks</h3>
+            <div class="skill-tags">
+              <span class="brutal-tag">PyTorch</span>
+              <span class="brutal-tag">LightGBM</span>
+              <span class="brutal-tag">AWS</span>
+              <span class="brutal-tag">Redis</span>
+              <span class="brutal-tag">Vercel</span>
+              <span class="brutal-tag">Render</span>
+              <span class="brutal-tag">Git / GitHub</span>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Initialize Contact</h2>
+        <div class="section-line reveal-scroll"></div>
+        <p class="section-desc">
+          Want to discuss deep learning collaboration, paper hybridizations, or software projects? Drop a message!
+        </p>
+        
+        <div class="contact-layout">
+          
+          <!-- Contact Info -->
+          <div class="contact-info reveal-scroll">
+            
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div class="contact-details">
+                <span class="contact-label">Email</span>
+                <a href="mailto:arpitamakvana2000@gmail.com" class="contact-value">arpitamakvana2000@gmail.com</a>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div class="contact-details">
+                <span class="contact-label">Phone</span>
+                <a href="tel:+919106509855" class="contact-value">+91 9106509855</a>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div class="contact-details">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Dwarka, Gujarat, India</span>
+              </div>
+            </div>
+            
+          </div>
+          
+          <!-- Contact Form -->
+          <div class="brutal-card reveal-scroll">
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" class="form-control" placeholder="Your Name" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" class="form-control" placeholder="you@example.com" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" class="form-control" placeholder="Write your message here..." required></textarea>
+              </div>
+              
+              <button type="submit" class="brutal-btn" style="width: 100%; justify-content: center;">Transmit Message</button>
+            </form>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-logo">Arpita.</div>
+      <p class="footer-text">
+        &copy; 2026 Arpita Makvana. Handcrafted with sand, stars, and code. All rights model-fit.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Command Palette Modal -->
+  <div id="cmd-palette" class="cmd-palette-overlay" role="dialog" aria-modal="true" aria-labelledby="cmd-search-input">
+    <div class="cmd-palette">
+      <div class="cmd-search-wrapper">
+        <span class="cmd-search-icon">🔍</span>
+        <input type="text" id="cmd-search-input" class="cmd-input" placeholder="Type a command or search sections..." autocomplete="off">
+      </div>
+      
+      <ul id="cmd-results-list" class="cmd-results">
+        <!-- Results rendered dynamically via Javascript -->
+      </ul>
+      
+      <div class="cmd-footer">
+        <span><kbd class="cmd-key">↑↓</kbd> to navigate</span>
+        <span><kbd class="cmd-key">Enter</kbd> to select</span>
+        <span><kbd class="cmd-key">Esc</kbd> to close</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close preview">✖</button>
+    <button class="lightbox-nav prev" id="lightbox-prev" aria-label="Previous image">◀</button>
+    <button class="lightbox-nav next" id="lightbox-next" aria-label="Next image">▶</button>
+    
+    <div class="lightbox-content brutal-card">
+      <img src="" alt="" id="lightbox-img">
+      <div class="lightbox-caption" id="lightbox-caption">
+        <span id="lightbox-cat">Category</span>
+        <h4 id="lightbox-title">Title</h4>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top brutal-btn" aria-label="Back to top">↑</button>
+
+  <!-- GSAP, ScrollTrigger & VanillaTilt libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
+
+  <!-- core app scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
